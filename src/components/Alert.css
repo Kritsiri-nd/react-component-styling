@@ -1,0 +1,64 @@
+/* Alert Container */
+.alert-container {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+  max-width: 400px;
+}
+
+.alert-container h1 {
+  color: #374151;
+  font-size: 16px;
+}
+
+/* Error Alert */
+.errorAlert {
+  background-color: #f19d9d;
+}
+
+.errorAlert img {
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+}
+
+/* Warning Alert */
+.warningAlert {
+  background-color: #f5baac;
+}
+
+.warningAlert img {
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+
+
+}
+
+/* Info Alert */
+.infoAlert {
+  background-color: #eccca3;
+}
+
+.infoAlert img {
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+
+
+}
+
+/* Success Alert */
+.successAlert {
+  background-color: #bbf7d0;
+}
+
+.successAlert img {
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+
+}
